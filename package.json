@@ -1,0 +1,23 @@
+{
+  "name": "scraper",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "scrape": "node scraper.js",
+    "scrape:baby": "node scraper.js --category=baby",
+    "scrape:dog": "node scraper.js --category=dog",
+    "scrape:household": "node scraper.js --category=household",
+    "scrape:fitness": "node scraper.js --category=fitness",
+    "scrape:beauty": "node scraper.js --category=beauty",
+    "analyze": "node analyze.js",
+    "analyze:verify": "node analyze.js --verify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}
